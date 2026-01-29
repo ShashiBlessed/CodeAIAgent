@@ -1,0 +1,114 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #eaeaea;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 30px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.2rem;
+    color: #00ffd5;
+}
+
+header p {
+    margin-top: 8px;
+    color: #b0c7d1;
+    font-size: 0.95rem;
+}
+
+form {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #cfeeff;
+}
+
+textarea {
+    width: 100%;
+    height: 140px;
+    resize: vertical;
+    padding: 12px;
+    font-size: 15px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: #0f1b22;
+    color: #eaeaea;
+}
+
+textarea::placeholder {
+    color: #7a9aa6;
+}
+
+button {
+    margin-top: 15px;
+    padding: 12px 24px;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: linear-gradient(135deg, #00ffd5, #00b3a4);
+    color: #003333;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(0, 255, 213, 0.4);
+}
+
+.output {
+    margin-top: 30px;
+}
+
+.output h2 {
+    margin-bottom: 10px;
+    color: #00ffd5;
+}
+
+pre {
+    background: #0b141a;
+    padding: 18px;
+    border-radius: 10px;
+    overflow-x: auto;
+    font-family: Consolas, monospace;
+    font-size: 14px;
+    line-height: 1.5;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+}
+
+footer {
+    margin-top: auto;
+    padding: 15px;
+    text-align: center;
+    font-size: 0.85rem;
+    color: #9bb3bd;
+    background: rgba(0, 0, 0, 0.3);
+}

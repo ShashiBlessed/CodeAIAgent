@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Python Code Agent</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Python Code Agent</h1>
+        <p>CPU-Optimized · Powered by Qwen2.5-Coder</p>
+    </header>
+
+    <form method="post">
+        <label for="prompt">Describe your Python task</label>
+        <textarea
+            name="prompt"
+            id="prompt"
+            placeholder="Example: Write a Python function to validate email addresses"
+            required></textarea>
+
+        <button type="submit">Generate Code</button>
+    </form>
+
+    {% if code %}
+    <section class="output">
+        <h2>Generated Python Code</h2>
+        <pre><code>{{ code }}</code></pre>
+    </section>
+    {% endif %}
+</div>
+
+<footer>
+    All rights reserved © ShashiPrathap 2026
+</footer>
+
+</body>
+</html>
